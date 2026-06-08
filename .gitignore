@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Local editor settings
+.vscode/
+
+# --- Optional: uncomment to keep large or third-party files out of a PUBLIC repo ---
+# Third-party PDFs you did not author (copyright):
+# 2024UGCourse*.pdf
+# MSci_Project_Guidelines.pdf
+# Large raw datasets (these are publicly downloadable instead):
+# *.zip
+# Data_for_UCI_named.csv
